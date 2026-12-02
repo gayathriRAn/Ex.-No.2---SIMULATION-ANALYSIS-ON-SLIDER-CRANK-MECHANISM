@@ -23,11 +23,11 @@
 ###  2. At C, draw CB of length 20 mm inclined at 1200 
 ###  3. With B as centre, BA 60mm, draw an arc to cut the horizontal at A. Join BA to complete the configuration diagram 
 
-###Vxy=Velocity of x with respect to y
-###Vx=Velocity of x with respect to ground
-###Va=40 mm/s     ω3=-0.33rad/s
-###Vba=-33.29 mm/s
-###Vb=31.34 mm/s
+Vxy=Velocity of x with respect to y
+Vx=Velocity of x with respect to ground
+Va=40 mm/s     ω3=-0.33rad/s
+Vba=-33.29 mm/s
+Vb=31.34 mm/s
 
 ###Stimulation is done by using Virtual lab
 
